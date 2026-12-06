@@ -1,0 +1,62 @@
+.venv/
+__pycache__/
+.pytest_cache/
+.env
+data/.qr_signing_secret
+data/uploads/*
+!data/uploads/.gitkeep
+data/outputs/*
+!data/outputs/.gitkeep
+data/qr_codes/*
+!data/qr_codes/.gitkeep
+data/models/*.pt
+data/parking.db
+
+# Additional exclusions
+venv/
+backups/
+.e2e_expiry_*/
+*.pt
+*.pth
+*.h5
+*.onnx
+work_sedan_frame.jpg
+
+# Local environments
+venv/
+.venv/
+
+# Database and backups
+data/*.db
+data/*.sqlite
+data/*.sqlite3
+backups/
+
+# Model files
+*.pt
+*.pth
+*.h5
+*.onnx
+data/models/*.p
+
+# Temporary test data
+.e2e_expiry_*/
+
+# Generated diagnostics and logs
+data/diagnostics/
+*.log
+
+# Local Ultralytics settings
+data/.ultralytics/
+
+# Generated personal test images
+work_sedan_frame.jpg
+
+# Local generated data
+data/diagnostics/
+data/.ultralytics/
+data/*.sqlite
+data/*.sqlite3
+data/models/*
+!data/models/README.txt
+data/parking_slots.8slot.pre396.json
