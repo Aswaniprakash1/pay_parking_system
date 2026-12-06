@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # AI Smart Parking Management System
 
 A Streamlit parking-management application with SQLite-backed bookings, slot QR codes,
@@ -226,3 +227,6 @@ directly to the public internet.
 ```powershell
 python -m unittest discover -s tests -v
 ```
+=======
+# pay_parking_system
+>>>>>>> origin/main
